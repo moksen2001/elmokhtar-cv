@@ -1,7 +1,7 @@
 {
  "name": "Focal-Shift",
  "short_name": "Focal-Shift",
- "description": "Prototype : louer, acheter et revendre du matériel photo et vidéo entre créateurs (challenge MBA ESG, données fictives).",
+ "description": "Prototype : louer, acheter et revendre du matériel photo et vidéo entre créateurs (challenge ESG Paris, données fictives).",
  "lang": "fr",
  "start_url": "./",
  "scope": "./",

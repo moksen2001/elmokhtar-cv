@@ -62,7 +62,7 @@ for u in USAGES:
 CONSEIL_RESULT = ('conseil-r', ())
 
 BANNER = '''<div id="fs-demo-bar" style="position:sticky;top:0;z-index:9999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:9px 16px;background:#c9a15f;color:#1d1a15;font:600 14px/1.3 Figtree,system-ui,sans-serif;text-align:center">
-<span>Démo statique du prototype Focal-Shift · challenge de fin d'études MBA ESG</span>
+<span>Démo statique du prototype Focal-Shift · challenge de fin d'études ESG Paris</span>
 <a href="../" style="color:#1d1a15;text-decoration:underline">← Retour au CV d'El Mokhtar Berrada</a></div>
 <div id="fs-toast" role="status" style="position:fixed;left:50%;bottom:24px;transform:translate(-50%,160%);z-index:10000;max-width:min(92vw,520px);padding:12px 18px;border-radius:12px;background:#ece6dc;color:#1d1a15;font:500 14px/1.4 Figtree,system-ui,sans-serif;box-shadow:0 12px 30px rgba(0,0,0,.4);transition:transform .4s cubic-bezier(.3,1.4,.5,1)"></div>
 <script>

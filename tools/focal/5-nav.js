@@ -249,7 +249,7 @@ function footer() {
     <div><h4>Utiliser Focal-Shift</h4><a href="#/explorer">Explorer le matériel</a><a href="#/demande">Publier un besoin</a><a href="#/conseil">Conseil en 5 questions</a><a href="#/comparer">Comparateur</a></div>
     <div><h4>Propriétaires</h4><a href="#/proposer">Proposer mon matériel</a><a href="#/proposer">Simulateur de revenus</a><a href="#/annonces">Mes annonces</a></div>
     <div><h4>Le prototype</h4><a href="#/a-propos">À propos du projet</a><a href="#/credits">Crédits photos</a><a href="#/confidentialite">Confidentialité et cookies</a><a href="../#projets">Retour au CV d’El Mokhtar Berrada</a></div>
-    <p class="fine">Prototype réalisé lors du challenge professionnel de fin d’études du MBA ESG (septembre 2026, équipe 4). Annonces, membres et prix sont fictifs ; le paiement est simulé. Photos de matériel sous licences libres Wikimedia Commons, voir les crédits.</p>
+    <p class="fine">Prototype réalisé lors du challenge professionnel de fin d’études de l'ESG Paris (septembre 2026, équipe 4). Annonces, membres et prix sont fictifs ; le paiement est simulé. Photos de matériel sous licences libres Wikimedia Commons, voir les crédits.</p>
   </div></footer>`;
 }
 

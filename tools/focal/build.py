@@ -22,7 +22,7 @@ out = head + body + '<script>\n/* Focal-Shift — prototype interactif · El Mok
 open(OUT + 'index.html', 'w', encoding='utf-8').write(out)
 manifest = {
     "name": "Focal-Shift", "short_name": "Focal-Shift",
-    "description": "Prototype : louer, acheter et revendre du matériel photo et vidéo entre créateurs (challenge MBA ESG, données fictives).",
+    "description": "Prototype : louer, acheter et revendre du matériel photo et vidéo entre créateurs (challenge ESG Paris, données fictives).",
     "lang": "fr", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait",
     "background_color": "#1b2127", "theme_color": "#1b2127",
     "icons": [{"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},

@@ -1,7 +1,7 @@
 
 /* ================= side panel, language, init ================= */
 const T={back:['Retour au CV','Back to CV'],banner:['<b>Démo</b> · Yema Watch Club, prototype d’application · photos produits © YEMA, projet étudiant non affilié, paiement simulé','<b>Demo</b> · Yema Watch Club, app prototype · product photos © YEMA, student project not affiliated, simulated payment'],
- pKicker:['Travail final · Mobile Apps · MBA ESG Paris · 2026','Final project · Mobile Apps · MBA ESG Paris · 2026'],pTitle:['Yema Watch Club — prototype interactif','Yema Watch Club — interactive prototype'],
+ pKicker:['Travail final · Mobile Apps · ESG Paris · 2026','Final project · Mobile Apps · ESG Paris · 2026'],pTitle:['Yema Watch Club — prototype interactif','Yema Watch Club — interactive prototype'],
  pIntro:['Vrais modèles YEMA, achat simulé de bout en bout, essai en réalité augmentée, collection certifiée et club VIP. El Mokhtar Berrada : Product Owner, UX/UI, chef de projet.','Real YEMA models, end-to-end simulated purchase, AR try-on, certified collection and VIP club. El Mokhtar Berrada: Product Owner, UX/UI, project manager.'],
  pGuided:['Parcours guidé · scénario d’Alexandre','Guided tour · Alexandre’s scenario'],pIndex:['Index des écrans','Screen index'],
  pNote:['Photos produits © YEMA, utilisées à titre illustratif. Projet étudiant non affilié à YEMA, paiement simulé.','Product photos © YEMA, used for illustration. Student project not affiliated with YEMA, simulated payment.'],pRestart:['Recommencer','Restart']};

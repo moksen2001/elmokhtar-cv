@@ -57,7 +57,7 @@ SCREENS.profil = () => {
     <div class="menu">${li('#/conseil', 'spark', 'Conseil en 5 questions')}${li('#/kit/interview', 'video', 'Kits par projet')}</div>
     <div class="mhd">Le prototype</div>
     <div class="menu">${li('#/a-propos', 'info', 'À propos du projet')}${li('#/confidentialite', 'lock', 'Confidentialité et cookies')}${li('#/credits', 'image', 'Crédits photos', DB.credits.length)}${isApp() ? li('', 'phone', 'Installer l’application', null, 'install-how') : ''}${li('../#projets', 'back', 'Retour au CV d’El Mokhtar')}</div>
-    ${isApp() ? `<div class="about"><b>Prototype du challenge professionnel de fin d’études</b><p class="small" style="margin:6px 0 10px;color:var(--ink-2)">MBA ESG, septembre 2026. Données fictives, paiement simulé.</p><a href="../#projets">← Retour au CV</a></div>` : ''}
+    ${isApp() ? `<div class="about"><b>Prototype du challenge professionnel de fin d’études</b><p class="small" style="margin:6px 0 10px;color:var(--ink-2)">ESG Paris, septembre 2026. Données fictives, paiement simulé.</p><a href="../#projets">← Retour au CV</a></div>` : ''}
     <button class="btn btn-ghost small" type="button" data-act="reset" style="margin-top:18px;color:var(--mute)">Réinitialiser la démo</button></div>`;
   return { title: 'Profil', root: true, live: true, html };
 };
@@ -220,8 +220,8 @@ SCREENS.privacy = () => ({
 SCREENS.about = () => ({
   title: 'À propos du projet',
   html: `<div style="max-width:760px">${isApp() ? '' : '<h1 style="margin-bottom:16px">À propos du projet</h1>'}
-    <div class="about" style="margin:0 0 18px"><b>Prototype du challenge professionnel de fin d’études (MBA ESG, sept. 2026) · données fictives</b><p class="small" style="margin:8px 0 0"><a href="../#projets">← Retour au CV d’El Mokhtar Berrada</a></p></div>
-    <p class="lead" style="font-size:1.05rem">Focal-Shift est le projet de l’équipe 4 (Carole, Cécile, El Mokhtar, Amina, Grâce) pour le hackathon de trois jours qui valide le MBA ESG et le titre RNCP « Manager de l’Innovation Numérique ».</p>
+    <div class="about" style="margin:0 0 18px"><b>Prototype du challenge professionnel de fin d’études (ESG Paris, sept. 2026) · données fictives</b><p class="small" style="margin:8px 0 0"><a href="../#projets">← Retour au CV d’El Mokhtar Berrada</a></p></div>
+    <p class="lead" style="font-size:1.05rem">Focal-Shift est le projet de l’équipe 4 (Carole, Cécile, El Mokhtar, Amina, Grâce) pour le hackathon de trois jours qui valide mon MBA Stratégie Digitale et le titre RNCP « Manager de l’Innovation Numérique ».</p>
     <p>La question posée : comment réunir achat, revente et location de matériel photo et vidéo premium dans un parcours fiable, local et accessible, pour prolonger la vie des équipements ? Notre réponse : un seul compte pour acheter, louer ou proposer du matériel, un conseil par usage, des prix complets affichés d’avance et des états des lieux documentés. Et surtout la demande par projet : on décrit son tournage, les propriétaires répondent avec un kit.</p>
     <div class="dsum" style="margin:20px 0"><div><small>Objectif du pilote à 6 mois</small><b>750 transactions en Île-de-France</b></div><div><small>Modèle</small><b>Commission à la transaction</b></div><div><small>Budget d’acquisition</small><b>50 000 €</b></div></div>
     <p>Pendant le hackathon, nous avons construit un prototype PHP/MySQL (21 tables, API REST, consentement RGPD avant toute balise). Cette version en est la démonstration statique : mêmes annonces, mêmes règles de prix, de conseil et de simulation, réécrites pour tourner dans le navigateur. Le paiement est simulé.</p>

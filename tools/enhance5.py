@@ -8,7 +8,7 @@ LOGOS = {  # organisation name as written in the .org line -> (file, monochrome 
   "Groupe ISM": ("ism.png","ism-line.png"),
   "Socium": ("socium.png","socium.png"),
   "NEOMA Business School": ("neoma.png","neoma.png"),
-  "MBA ESG": ("esg.png","esg.png"),
+  "ESG Paris": ("esg.png","esg.png"),
   "PNUD": ("undp.png","undp-line.png"),
   "UNDP": ("undp.png","undp-line.png"),
   "Scrum.org": ("scrumorg.png","scrumorg.png"),
